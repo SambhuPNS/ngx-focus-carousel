@@ -1,0 +1,31 @@
+{
+  "name": "ngx-focus-carousel",
+  "version": "0.0.1",
+  "description": "An Angular carousel component with a focus/zoom effect — the center card enlarges as you scroll. Supports custom templates.",
+  "keywords": [
+    "angular",
+    "carousel",
+    "focus",
+    "zoom",
+    "scroll",
+    "ngx",
+    "angular-carousel",
+    "ngx-focus-carousel"
+  ],
+  "license": "MIT",
+  "author": "SambhuPNS",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SambhuPNS/ngx-focus-carousel.git"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=16.0.0",
+    "@angular/core": ">=16.0.0",
+    "@angular/material": ">=16.0.0",
+    "@angular/cdk": ">=16.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
